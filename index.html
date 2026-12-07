@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MSG Advogados | Monteiro, Sampaio &amp; Guimarães Advogados em Icaraí, Niterói</title>
+  <meta name="description" content="Monteiro, Sampaio &amp; Guimarães Advogados: escritório full service em Icaraí, Niterói, com atendimento online em todo o Brasil. Nota 5,0 no Google com 23 avaliações.">
+  <meta name="theme-color" content="#0B0F17">
+
+  <!-- Prévia ao compartilhar o link no WhatsApp/Instagram -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MSG Advogados | Icaraí, Niterói">
+  <meta property="og:description" content="Escritório full service em Icaraí, com atendimento presencial em Niterói e online em todo o Brasil. Nota 5,0 no Google.">
+  <meta property="og:locale" content="pt_BR">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230B0F17'/%3E%3Cpath d='M32 8 54 20v24L32 56 10 44V20Z' fill='none' stroke='%23C5A059' stroke-width='2.5'/%3E%3Cpath d='M20 42V23l12 13 12-13v19' fill='none' stroke='%23CBD5E1' stroke-width='3.5' stroke-linejoin='miter'/%3E%3C/svg%3E">
+
+  <!-- Fontes: preconnect abre a conexão antes e acelera o carregamento -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind via CDN (ideal para protótipo) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            night: '#0B0F17',
+            petrol: '#121824',
+            ice: '#F8FAFC',
+            silver: '#CBD5E1',
+            gold: { DEFAULT: '#C5A059', soft: '#D9BE86', deep: '#9E7C3C' },
+            ink: '#1E293B',
+            whats: '#25D366'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Dados estruturados: ajudam o Google a entender que é um escritório de advocacia local -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Monteiro, Sampaio & Guimarães Advogados",
+    "alternateName": "MSG Advogados",
+    "telephone": "+55-21-98623-0604",
+    "areaServed": "BR",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Sete de Setembro, 317, Sala 808 - Edifício Near Offices",
+      "addressLocality": "Niterói",
+      "addressRegion": "RJ",
+      "postalCode": "24230-251",
+      "addressCountry": "BR"
+    },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "23" }
+  }
+  </script>
+
+  <style>
+    body { -webkit-font-smoothing: antialiased; }
+    /* Compensa o header fixo ao rolar até uma âncora */
+    section[id] { scroll-margin-top: 72px; }
+    /* Filete dourado usado como detalhe de autoridade */
+    .gold-rule { width: 48px; height: 1px; background: linear-gradient(90deg, #C5A059, rgba(197,160,89,0)); }
+    /* Textura sutil no hero, feita só com CSS (zero imagens = carregamento rápido) */
+    .hero-bg {
+      background:
+        radial-gradient(ellipse 80% 60% at 85% 0%, rgba(197,160,89,.10), transparent 60%),
+        radial-gradient(ellipse 70% 50% at 0% 100%, rgba(203,213,225,.06), transparent 60%),
+        #0B0F17;
+    }
+    .grid-lines {
+      background-image: linear-gradient(rgba(203,213,225,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(203,213,225,.04) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: linear-gradient(180deg, #000 0%, transparent 85%);
+      -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 85%);
+    }
+    /* Animação de entrada leve; desativada para quem prefere menos movimento */
+    .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.is-visible { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+
+<body class="bg-night font-sans text-silver">
+
+  <!-- Link de acessibilidade para leitores de tela -->
+  <a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-gold focus:text-night focus:px-4 focus:py-2 focus:rounded">Pular para o conteúdo</a>
+
+  <!-- ============ CABEÇALHO ============ -->
+  <header id="topo" class="fixed inset-x-0 top-0 z-50 transition-colors duration-300">
+    <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
+      <a href="#inicio" class="flex items-center gap-3" aria-label="MSG Advogados, voltar ao início">
+        <!-- Monograma: hexágono (solidez/estrutura) + M geométrico em prata, com filete dourado -->
+        <svg class="h-10 w-10 shrink-0" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <path d="M32 3 57 17.5v29L32 61 7 46.5v-29Z" stroke="#C5A059" stroke-width="1.6"/>
+          <path d="M32 9.5 51.5 20.75v22.5L32 54.5 12.5 43.25v-22.5Z" stroke="#C5A059" stroke-opacity=".35" stroke-width=".8"/>
+          <path d="M19.5 43V21.5L32 35.5l12.5-14V43" stroke="#CBD5E1" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter"/>
+          <path d="M27 43h10" stroke="#C5A059" stroke-width="1.6"/>
+        </svg>
+        <span class="leading-none">
+          <span class="block font-serif text-[19px] font-semibold tracking-[0.18em] text-ice">MSG</span>
+          <span class="mt-1 block text-[9.5px] font-medium tracking-[0.32em] text-gold">ADVOGADOS</span>
+        </span>
+      </a>
+
+      <nav class="hidden items-center gap-8 text-sm md:flex" aria-label="Navegação principal">
+        <a href="#areas" class="transition hover:text-gold">Áreas de atuação</a>
+        <a href="#escritorio" class="transition hover:text-gold">O escritório</a>
+        <a href="#avaliacoes" class="transition hover:text-gold">Avaliações</a>
+        <a href="#contato" class="transition hover:text-gold">Contato</a>
+      </nav>
+
+      <a href="https://wa.me/5521986230604?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20MSG%20Advogados%20e%20gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener"
+         class="inline-flex min-h-[40px] items-center gap-2 rounded-md border border-gold/60 px-3.5 text-[13px] font-medium text-gold transition hover:bg-gold hover:text-night">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36A9.4 9.4 0 0 1 2.6 12c0-5.2 4.24-9.44 9.46-9.44 2.52 0 4.9.99 6.68 2.77a9.38 9.38 0 0 1 2.76 6.68c0 5.21-4.24 9.45-9.45 9.45m8.04-17.5A11.3 11.3 0 0 0 12.05.67C5.78.67.68 5.77.68 12.04c0 2 .52 3.96 1.52 5.68L.58 23.33l5.74-1.5a11.33 11.33 0 0 0 5.73 1.46c6.27 0 11.37-5.1 11.37-11.37 0-3.04-1.18-5.9-3.33-8.04"/></svg>
+        <span>Fale conosco</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ============ HERO ============ -->
+    <section id="inicio" class="hero-bg relative overflow-hidden pt-16">
+      <div class="grid-lines pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="relative mx-auto max-w-6xl px-4 pb-16 pt-12 sm:px-6 md:pb-24 md:pt-20">
+
+        <!-- Selo de prova social logo no topo: é o 1º argumento de confiança que o visitante vê -->
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Monteiro+Sampaio+Guimar%C3%A3es+Advogados+Niter%C3%B3i" target="_blank" rel="noopener"
+           class="inline-flex items-center gap-2 rounded-full border border-silver/15 bg-white/[0.03] px-3 py-1.5 text-xs text-silver">
+          <span class="flex text-gold" aria-hidden="true"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg></span>
+          <span><strong class="font-semibold text-ice">5,0</strong> no Google · 23 avaliações</span>
+        </a>
+
+        <p class="mt-7 text-[11px] font-medium uppercase tracking-[0.28em] text-gold">Icaraí · Niterói · Todo o Brasil</p>
+
+        <h1 class="mt-3 max-w-3xl font-serif text-[40px] font-semibold leading-[1.05] text-ice sm:text-5xl md:text-6xl">
+          Assessoria jurídica técnica, estratégica e próxima de você.
+        </h1>
+
+        <p class="mt-5 max-w-xl text-[15.5px] leading-relaxed text-silver/90 md:text-lg">
+          A <strong class="font-medium text-ice">Monteiro, Sampaio &amp; Guimarães Advogados</strong> é um escritório full service em Icaraí, com atendimento presencial em Niterói e atuação digital em todo o território nacional.
+        </p>
+
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a href="https://wa.me/5521986230604?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20MSG%20Advogados%20e%20gostaria%20de%20agendar%20um%20atendimento%20para%20analisar%20meu%20caso." target="_blank" rel="noopener"
+             class="inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-md bg-gold px-6 text-[15px] font-semibold text-night shadow-lg shadow-gold/10 transition hover:bg-gold-soft">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36A9.4 9.4 0 0 1 2.6 12c0-5.2 4.24-9.44 9.46-9.44 2.52 0 4.9.99 6.68 2.77a9.38 9.38 0 0 1 2.76 6.68c0 5.21-4.24 9.45-9.45 9.45m8.04-17.5A11.3 11.3 0 0 0 12.05.67C5.78.67.68 5.77.68 12.04c0 2 .52 3.96 1.52 5.68L.58 23.33l5.74-1.5a11.33 11.33 0 0 0 5.73 1.46c6.27 0 11.37-5.1 11.37-11.37 0-3.04-1.18-5.9-3.33-8.04"/></svg>
+            Agendar pelo WhatsApp
+          </a>
+          <a href="#areas"
+             class="inline-flex min-h-[52px] items-center justify-center rounded-md border border-silver/25 px-6 text-[15px] font-medium text-ice transition hover:border-gold hover:text-gold">
+            Conhecer as áreas de atuação
+          </a>
+        </div>
+
+        <!-- Faixa de credenciais: frases curtas e escaneáveis -->
+        <ul class="mt-12 grid grid-cols-2 gap-x-4 gap-y-5 border-t border-silver/10 pt-8 text-sm md:grid-cols-4">
+          <li>
+            <span class="block font-serif text-3xl font-semibold text-ice">5,0</span>
+            <span class="text-[13px] text-silver/75">Nota no Google</span>
+          </li>
+          <li>
+            <span class="block font-serif text-3xl font-semibold text-ice">6</span>
+            <span class="text-[13px] text-silver/75">Frentes de atuação</span>
+          </li>
+          <li>
+            <span class="block font-serif text-3xl font-semibold text-ice">Full</span>
+            <span class="text-[13px] text-silver/75">Service jurídico</span>
+          </li>
+          <li>
+            <span class="block font-serif text-3xl font-semibold text-ice">BR</span>
+            <span class="text-[13px] text-silver/75">Atendimento online</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ÁREAS DE ATUAÇÃO ============ -->
+    <section id="areas" class="bg-ice py-16 text-ink md:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="reveal max-w-2xl">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.28em] text-gold-deep">Áreas de atuação</p>
+          <h2 class="mt-3 font-serif text-[34px] font-semibold leading-tight text-night md:text-[44px]">Atuação completa para pessoas, famílias e empresas</h2>
+          <div class="gold-rule mt-5"></div>
+          <p class="mt-5 text-[15.5px] leading-relaxed text-slate-600">Selecione a área relacionada à sua necessidade para conversar diretamente com a equipe responsável.</p>
+        </div>
+
+        <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+
+          <!-- Card 1 -->
+          <article class="reveal flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+            <div class="flex h-11 w-11 items-center justify-center rounded-lg bg-night text-gold" aria-hidden="true">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 4l9 6.5"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-5h4v5"/></svg>
+            </div>
+            <h3 class="mt-5 font-serif text-[23px] font-semibold leading-snug text-night">Direito Imobiliário e Condominial</h3>
+            <p class="mt-2 flex-1 text-[14.5px] leading-relaxed text-slate-600">Compra e venda, locação, regularização de imóveis e assessoria a condomínios.</p>
+            <a href="https://wa.me/5521986230604?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20MSG%20Advogados%20e%20gostaria%20de%20consultar%20sobre%20Direito%20Imobili%C3%A1rio%20e%20Condominial." target="_blank" rel="noopener"
+               class="mt-6 inline-flex min-h-[46px] items-center justify-center gap-2 rounded-md bg-night px-4 text-sm font-medium text-ice transition hover:bg-petrol">
+              Falar com a equipe <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="reveal flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+            <div class="flex h-11 w-11 items-center justify-center rounded-lg bg-night text-gold" aria-hidden="true">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg>
+            </div>
+            <h3 class="mt-5 font-serif text-[23px] font-semibold leading-snug text-night">Direito Contratual e Empresarial</h3>
+            <p class="mt-2 flex-1 text-[14.5px] leading-relaxed text-slate-600">Elaboração e revisão de contratos, estruturação societária e prevenção de litígios.</p>
+            <a href="https://wa.me/5521986230604?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20MSG%20Advogados%20e%20gostaria%20de%20consultar%20sobre%20Direito%20Contratual%20e%20Empresarial." target="_blank" rel="noopener"
+               class="mt-6 inline-flex min-h-[46px] items-center justify-center gap-2 rounded-md bg-night px-4 text-sm font-medium text-ice transition hover:bg-petrol">
+              Falar com a equipe <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="reveal flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+            <div class="flex h-11 w-11 items-center justify-center rounded-lg bg-night text-gold" aria-hidden="true">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.4 8.3 8 9 4.6-.7 8-4 8-9V6Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3 class="mt-5 font-serif text-[23px] font-semibold leading-snug text-night">Direito do Consumidor e Bancário</h3>
+            <p class="mt-2 flex-1 text-[14.5px] leading-relaxed text-slate-600">Ações contra concessionárias de serviços públicos, abusos bancários e negativação indevida.</p>
+            <a href="https://wa.me/5521986230604?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20MSG%20Advogados%20e%20gostaria%20de%20consultar%20sobre%20Direito%20do%20Consumidor%20e%20Banc%C3%A1rio." target="_blank" rel="noopener"
+               class="mt-6 inline-flex min-h-[46px] items-center justify-center gap-2 rounded-md bg-night px-4 text-sm font-medium text-ice transition hover:bg-petrol">
+              Falar com a equipe <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="reveal flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+            <div class="flex h-11 w-11 items-center justify-center rounded-lg bg-night text-gold" aria-hidden="true">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15 14.2c.6-.2 1.3-.2 2-.2 2.4 0 4 1.8 4 4.5"/></svg>
+            </div>
+            <h3 class="mt-5 font-serif text-[23px] font-semibold leading-snug text-night">Direito de Família e Sucessões</h3>
+            <p class="mt-2 flex-1 text-[14.5px] leading-relaxed text-slate-600">Divórcio, inventário, guarda e planejamento sucessório, conduzidos com sigilo e acolhimento.</p>
+            <a href="https://wa.me/5521986230604?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20MSG%20Advogados%20e%20gostaria%20de%20consultar%20sobre%20Direito%20de%20Fam%C3%ADlia%20e%20Sucess%C3%B5es." target="_blank" rel="noopener"
+               class="mt-6 inline-flex min-h-[46px] items-center justify-center gap-2 rounded-md bg-night px-4 text-sm font-medium text-ice transition hover:bg-petrol">
+              Falar com a equipe <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="reveal flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+            <div class="flex h-11 w-11 items-center justify-center rounded-lg bg-night text-gold" aria-hidden="true">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M5 7h14"/><path d="m5 7-3 7a3.5 3.5 0 0 0 6 0Z"/><path d="m19 7-3 7a3.5 3.5 0 0 0 6 0Z"/><path d="M8 21h8"/></svg>
+            </div>
+            <h3 class="mt-5 font-serif text-[23px] font-semibold leading-snug text-night">Direito Trabalhista e Tributário</h3>
+            <p class="mt-2 flex-1 text-[14.5px] leading-relaxed text-slate-600">Defesa estratégica de direitos trabalhistas e consultoria tributária.</p>
+            <a href="https://wa.me/5521986230604?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20MSG%20Advogados%20e%20gostaria%20de%20consultar%20sobre%20Direito%20Trabalhista%20e%20Tribut%C3%A1rio." target="_blank" rel="noopener"
+               class="mt-6 inline-flex min-h-[46px] items-center justify-center gap-2 rounded-md bg-night px-4 text-sm font-medium text-ice transition hover:bg-petrol">
+              Falar com a equipe <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="reveal flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+            <div class="flex h-11 w-11 items-center justify-center rounded-lg bg-night text-gold" aria-hidden="true">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="16" r="1.4"/></svg>
+            </div>
+            <h3 class="mt-5 font-serif text-[23px] font-semibold leading-snug text-night">Direito Médico, Digital e Propriedade Intelectual</h3>
+            <p class="mt-2 flex-1 text-[14.5px] leading-relaxed text-slate-600">Proteção de dados, registro de marcas e defesa profissional.</p>
+            <a href="https://wa.me/5521986230604?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20MSG%20Advogados%20e%20gostaria%20de%20consultar%20sobre%20Direito%20M%C3%A9dico%2C%20Digital%20e%20Propriedade%20Intelectual." target="_blank" rel="noopener"
+               class="mt-6 inline-flex min-h-[46px] items-center justify-center gap-2 rounded-md bg-night px-4 text-sm font-medium text-ice transition hover:bg-petrol">
+              Falar com a equipe <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DIFERENCIAIS / O ESCRITÓRIO ============ -->
+    <section id="escritorio" class="bg-petrol py-16 md:py-24">
+      <div class="mx-auto grid max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-[1fr_1.2fr] lg:gap-16">
+        <div class="reveal">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.28em] text-gold">O escritório</p>
+          <h2 class="mt-3 font-serif text-[34px] font-semibold leading-tight text-ice md:text-[44px]">Cada caso analisado com técnica e atenção individual</h2>
+          <div class="gold-rule mt-5"></div>
+          <p class="mt-5 text-[15.5px] leading-relaxed text-silver/85">Sediado no Edifício Near Offices, em Icaraí, o escritório reúne diferentes áreas do Direito para oferecer orientação integrada, com atendimento presencial em Niterói e online em todo o país.</p>
+        </div>
+
+        <ul class="grid gap-px overflow-hidden rounded-xl border border-silver/10 bg-silver/10 sm:grid-cols-2">
+          <li class="reveal bg-petrol p-6">
+            <svg class="h-6 w-6 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+            <h3 class="mt-4 font-serif text-[22px] font-semibold text-ice">Atendimento técnico e personalizado</h3>
+            <p class="mt-2 text-[14.5px] leading-relaxed text-silver/80">Orientação adequada à realidade de cada cliente, com escuta atenta desde o primeiro contato.</p>
+          </li>
+          <li class="reveal bg-petrol p-6">
+            <svg class="h-6 w-6 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/><path d="M8.5 11h5M11 8.5v5"/></svg>
+            <h3 class="mt-4 font-serif text-[22px] font-semibold text-ice">Análise estratégica de cada caso</h3>
+            <p class="mt-2 text-[14.5px] leading-relaxed text-silver/80">Estudo cuidadoso dos fatos e documentos para indicar o caminho jurídico mais adequado.</p>
+          </li>
+          <li class="reveal bg-petrol p-6">
+            <svg class="h-6 w-6 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+            <h3 class="mt-4 font-serif text-[22px] font-semibold text-ice">Transparência em todas as etapas</h3>
+            <p class="mt-2 text-[14.5px] leading-relaxed text-silver/80">Comunicação clara sobre o andamento do caso, para que você acompanhe cada decisão.</p>
+          </li>
+          <li class="reveal bg-petrol p-6">
+            <svg class="h-6 w-6 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3Z"/></svg>
+            <h3 class="mt-4 font-serif text-[22px] font-semibold text-ice">Atuação digital em todo o Brasil</h3>
+            <p class="mt-2 text-[14.5px] leading-relaxed text-silver/80">Reuniões online e acompanhamento remoto para clientes de qualquer estado.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ AVALIAÇÕES GOOGLE ============ -->
+    <section id="avaliacoes" class="bg-ice py-16 text-ink md:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="reveal flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+          <div class="max-w-xl">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.28em] text-gold-deep">Avaliações</p>
+            <h2 class="mt-3 font-serif text-[34px] font-semibold leading-tight text-night md:text-[44px]">O que dizem os clientes no Google</h2>
+            <div class="gold-rule mt-5"></div>
+          </div>
+          <!-- Resumo da nota no padrão visual do Google -->
+          <div class="flex items-center gap-4 rounded-xl border border-slate-200 bg-white px-5 py-4 shadow-sm">
+            <svg class="h-8 w-8 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.27c0-.85-.08-1.67-.22-2.45H12v4.64h6.45a5.5 5.5 0 0 1-2.39 3.62v3h3.87c2.26-2.09 3.57-5.17 3.57-8.81"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.92l-3.87-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.71-4.95h-4v3.1A12 12 0 0 0 12 24"/><path fill="#FBBC05" d="M5.29 14.28a7.2 7.2 0 0 1 0-4.56v-3.1h-4a12 12 0 0 0 0 10.76z"/><path fill="#EA4335" d="M12 4.77c1.76 0 3.34.6 4.58 1.8l3.43-3.43A11.5 11.5 0 0 0 12 0 12 12 0 0 0 1.29 6.62l4 3.1C6.23 6.88 8.88 4.77 12 4.77"/></svg>
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-2xl font-semibold text-night">5,0</span>
+                <span class="flex text-[#FBBC04]" aria-label="5 de 5 estrelas"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg></span>
+              </div>
+              <p class="text-[13px] text-slate-500">23 avaliações verificadas</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rolagem horizontal no celular (economiza altura de tela); grade no desktop -->
+        <div class="-mx-4 mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 lg:grid-cols-4" role="list">
+          <figure class="reveal flex w-[84%] shrink-0 snap-start flex-col rounded-xl border border-slate-200 bg-white p-5 shadow-sm sm:w-auto" role="listitem">
+            <div class="flex items-center gap-3">
+              <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-sm font-semibold text-white" style="background:#7C3AED" aria-hidden="true">VM</span>
+              <div class="min-w-0 flex-1">
+                <p class="flex items-center gap-1 truncate text-[14.5px] font-semibold text-night">Viviane Monteiro
+                  <svg class="h-4 w-4 shrink-0 text-[#1A73E8]" viewBox="0 0 24 24" fill="currentColor" aria-label="Avaliação verificada"><path d="M12 1.5l2.6 1.9 3.2-.1 1 3 2.6 1.9-1 3 1 3-2.6 1.9-1 3-3.2-.1L12 22.5l-2.6-1.9-3.2.1-1-3-2.6-1.9 1-3-1-3 2.6-1.9 1-3 3.2.1Z"/><path d="m8.5 12 2.4 2.4 4.6-4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </p>
+                <p class="text-xs text-slate-500">Avaliação no Google</p>
+              </div>
+              <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.27c0-.85-.08-1.67-.22-2.45H12v4.64h6.45a5.5 5.5 0 0 1-2.39 3.62v3h3.87c2.26-2.09 3.57-5.17 3.57-8.81"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.92l-3.87-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.71-4.95h-4v3.1A12 12 0 0 0 12 24"/><path fill="#FBBC05" d="M5.29 14.28a7.2 7.2 0 0 1 0-4.56v-3.1h-4a12 12 0 0 0 0 10.76z"/><path fill="#EA4335" d="M12 4.77c1.76 0 3.34.6 4.58 1.8l3.43-3.43A11.5 11.5 0 0 0 12 0 12 12 0 0 0 1.29 6.62l4 3.1C6.23 6.88 8.88 4.77 12 4.77"/></svg>
+            </div>
+            <div class="mt-3 flex text-[#FBBC04]" aria-label="5 de 5 estrelas"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg></div>
+            <blockquote class="mt-3 flex-1 text-[14.5px] leading-relaxed text-slate-700">“Profissionais qualificados, me atenderam super bem e com eficiência, sanaram minhas dúvidas e me mostraram meus direitos. Rapidamente entraram com ação contra as empresas Enel e Águas do Rio. Com certeza se eu precisar de advogados novamente irei contactá-los. Recomendo!”</blockquote>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Monteiro+Sampaio+Guimar%C3%A3es+Advogados+Niter%C3%B3i" target="_blank" rel="noopener" class="mt-4 inline-flex min-h-[40px] items-center gap-1.5 text-[13px] font-medium text-[#1A73E8] hover:underline">Ver no Google
+              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </figure>
+          <figure class="reveal flex w-[84%] shrink-0 snap-start flex-col rounded-xl border border-slate-200 bg-white p-5 shadow-sm sm:w-auto" role="listitem">
+            <div class="flex items-center gap-3">
+              <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-sm font-semibold text-white" style="background:#0E7490" aria-hidden="true">CM</span>
+              <div class="min-w-0 flex-1">
+                <p class="flex items-center gap-1 truncate text-[14.5px] font-semibold text-night">Caio Moreira
+                  <svg class="h-4 w-4 shrink-0 text-[#1A73E8]" viewBox="0 0 24 24" fill="currentColor" aria-label="Avaliação verificada"><path d="M12 1.5l2.6 1.9 3.2-.1 1 3 2.6 1.9-1 3 1 3-2.6 1.9-1 3-3.2-.1L12 22.5l-2.6-1.9-3.2.1-1-3-2.6-1.9 1-3-1-3 2.6-1.9 1-3 3.2.1Z"/><path d="m8.5 12 2.4 2.4 4.6-4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </p>
+                <p class="text-xs text-slate-500">Avaliação no Google</p>
+              </div>
+              <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.27c0-.85-.08-1.67-.22-2.45H12v4.64h6.45a5.5 5.5 0 0 1-2.39 3.62v3h3.87c2.26-2.09 3.57-5.17 3.57-8.81"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.92l-3.87-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.71-4.95h-4v3.1A12 12 0 0 0 12 24"/><path fill="#FBBC05" d="M5.29 14.28a7.2 7.2 0 0 1 0-4.56v-3.1h-4a12 12 0 0 0 0 10.76z"/><path fill="#EA4335" d="M12 4.77c1.76 0 3.34.6 4.58 1.8l3.43-3.43A11.5 11.5 0 0 0 12 0 12 12 0 0 0 1.29 6.62l4 3.1C6.23 6.88 8.88 4.77 12 4.77"/></svg>
+            </div>
+            <div class="mt-3 flex text-[#FBBC04]" aria-label="5 de 5 estrelas"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg></div>
+            <blockquote class="mt-3 flex-1 text-[14.5px] leading-relaxed text-slate-700">“Ótima equipe. Prestam um serviço muito bom e todos têm um caráter muito íntegro.”</blockquote>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Monteiro+Sampaio+Guimar%C3%A3es+Advogados+Niter%C3%B3i" target="_blank" rel="noopener" class="mt-4 inline-flex min-h-[40px] items-center gap-1.5 text-[13px] font-medium text-[#1A73E8] hover:underline">Ver no Google
+              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </figure>
+          <figure class="reveal flex w-[84%] shrink-0 snap-start flex-col rounded-xl border border-slate-200 bg-white p-5 shadow-sm sm:w-auto" role="listitem">
+            <div class="flex items-center gap-3">
+              <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-sm font-semibold text-white" style="background:#B45309" aria-hidden="true">LA</span>
+              <div class="min-w-0 flex-1">
+                <p class="flex items-center gap-1 truncate text-[14.5px] font-semibold text-night">Laiz Arão
+                  <svg class="h-4 w-4 shrink-0 text-[#1A73E8]" viewBox="0 0 24 24" fill="currentColor" aria-label="Avaliação verificada"><path d="M12 1.5l2.6 1.9 3.2-.1 1 3 2.6 1.9-1 3 1 3-2.6 1.9-1 3-3.2-.1L12 22.5l-2.6-1.9-3.2.1-1-3-2.6-1.9 1-3-1-3 2.6-1.9 1-3 3.2.1Z"/><path d="m8.5 12 2.4 2.4 4.6-4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </p>
+                <p class="text-xs text-slate-500">Avaliação no Google</p>
+              </div>
+              <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.27c0-.85-.08-1.67-.22-2.45H12v4.64h6.45a5.5 5.5 0 0 1-2.39 3.62v3h3.87c2.26-2.09 3.57-5.17 3.57-8.81"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.92l-3.87-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.71-4.95h-4v3.1A12 12 0 0 0 12 24"/><path fill="#FBBC05" d="M5.29 14.28a7.2 7.2 0 0 1 0-4.56v-3.1h-4a12 12 0 0 0 0 10.76z"/><path fill="#EA4335" d="M12 4.77c1.76 0 3.34.6 4.58 1.8l3.43-3.43A11.5 11.5 0 0 0 12 0 12 12 0 0 0 1.29 6.62l4 3.1C6.23 6.88 8.88 4.77 12 4.77"/></svg>
+            </div>
+            <div class="mt-3 flex text-[#FBBC04]" aria-label="5 de 5 estrelas"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg></div>
+            <blockquote class="mt-3 flex-1 text-[14.5px] leading-relaxed text-slate-700">“Empresa formada por excelentes advogados, com muito comprometimento com seus clientes.”</blockquote>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Monteiro+Sampaio+Guimar%C3%A3es+Advogados+Niter%C3%B3i" target="_blank" rel="noopener" class="mt-4 inline-flex min-h-[40px] items-center gap-1.5 text-[13px] font-medium text-[#1A73E8] hover:underline">Ver no Google
+              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </figure>
+          <figure class="reveal flex w-[84%] shrink-0 snap-start flex-col rounded-xl border border-slate-200 bg-white p-5 shadow-sm sm:w-auto" role="listitem">
+            <div class="flex items-center gap-3">
+              <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-sm font-semibold text-white" style="background:#15803D" aria-hidden="true">DA</span>
+              <div class="min-w-0 flex-1">
+                <p class="flex items-center gap-1 truncate text-[14.5px] font-semibold text-night">Daniel Andrade
+                  <svg class="h-4 w-4 shrink-0 text-[#1A73E8]" viewBox="0 0 24 24" fill="currentColor" aria-label="Avaliação verificada"><path d="M12 1.5l2.6 1.9 3.2-.1 1 3 2.6 1.9-1 3 1 3-2.6 1.9-1 3-3.2-.1L12 22.5l-2.6-1.9-3.2.1-1-3-2.6-1.9 1-3-1-3 2.6-1.9 1-3 3.2.1Z"/><path d="m8.5 12 2.4 2.4 4.6-4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </p>
+                <p class="text-xs text-slate-500">Avaliação no Google</p>
+              </div>
+              <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.27c0-.85-.08-1.67-.22-2.45H12v4.64h6.45a5.5 5.5 0 0 1-2.39 3.62v3h3.87c2.26-2.09 3.57-5.17 3.57-8.81"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.92l-3.87-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.71-4.95h-4v3.1A12 12 0 0 0 12 24"/><path fill="#FBBC05" d="M5.29 14.28a7.2 7.2 0 0 1 0-4.56v-3.1h-4a12 12 0 0 0 0 10.76z"/><path fill="#EA4335" d="M12 4.77c1.76 0 3.34.6 4.58 1.8l3.43-3.43A11.5 11.5 0 0 0 12 0 12 12 0 0 0 1.29 6.62l4 3.1C6.23 6.88 8.88 4.77 12 4.77"/></svg>
+            </div>
+            <div class="mt-3 flex text-[#FBBC04]" aria-label="5 de 5 estrelas"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></svg></div>
+            <blockquote class="mt-3 flex-1 text-[14.5px] leading-relaxed text-slate-700">“Competência, atenção e valores tudo resumido em um único lugar. Super indico.”</blockquote>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Monteiro+Sampaio+Guimar%C3%A3es+Advogados+Niter%C3%B3i" target="_blank" rel="noopener" class="mt-4 inline-flex min-h-[40px] items-center gap-1.5 text-[13px] font-medium text-[#1A73E8] hover:underline">Ver no Google
+              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </figure>
+        </div>
+
+        <div class="mt-8 text-center">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Monteiro+Sampaio+Guimar%C3%A3es+Advogados+Niter%C3%B3i" target="_blank" rel="noopener"
+             class="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-md border border-slate-300 bg-white px-5 text-sm font-medium text-night transition hover:border-gold-deep hover:text-gold-deep">
+            <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.27c0-.85-.08-1.67-.22-2.45H12v4.64h6.45a5.5 5.5 0 0 1-2.39 3.62v3h3.87c2.26-2.09 3.57-5.17 3.57-8.81"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.92l-3.87-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.71-4.95h-4v3.1A12 12 0 0 0 12 24"/><path fill="#FBBC05" d="M5.29 14.28a7.2 7.2 0 0 1 0-4.56v-3.1h-4a12 12 0 0 0 0 10.76z"/><path fill="#EA4335" d="M12 4.77c1.76 0 3.34.6 4.58 1.8l3.43-3.43A11.5 11.5 0 0 0 12 0 12 12 0 0 0 1.29 6.62l4 3.1C6.23 6.88 8.88 4.77 12 4.77"/></svg>
+            Ver todas as avaliações no Google
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOCALIZAÇÃO ============ -->
+    <section id="contato" class="bg-petrol py-16 md:py-24">
+      <div class="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:items-center">
+        <div class="reveal">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.28em] text-gold">Onde estamos</p>
+          <h2 class="mt-3 font-serif text-[34px] font-semibold leading-tight text-ice md:text-[44px]">Presencial em Icaraí, online em todo o Brasil</h2>
+          <div class="gold-rule mt-5"></div>
+
+          <address class="mt-7 space-y-5 not-italic">
+            <div class="flex gap-4">
+              <svg class="mt-0.5 h-5 w-5 shrink-0 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>
+              <p class="text-[15px] leading-relaxed text-silver/90">
+                <strong class="font-medium text-ice">Edifício Near Offices</strong><br>
+                Av. Sete de Setembro, 317, Sala 808<br>
+                Icaraí, Niterói - RJ · CEP 24230-251
+              </p>
+            </div>
+            <div class="flex gap-4">
+              <svg class="mt-0.5 h-5 w-5 shrink-0 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3Z"/></svg>
+              <p class="text-[15px] leading-relaxed text-silver/90">Atendimento presencial em Icaraí e online em todo o Brasil.</p>
+            </div>
+            <div class="flex gap-4">
+              <svg class="mt-0.5 h-5 w-5 shrink-0 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+              <a href="tel:+5521986230604" class="text-[15px] text-silver/90 underline decoration-gold/40 underline-offset-4 hover:text-gold">(21) 98623-0604</a>
+            </div>
+          </address>
+
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a href="https://wa.me/5521986230604?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20MSG%20Advogados%20e%20gostaria%20de%20agendar%20um%20atendimento%20no%20escrit%C3%B3rio%20em%20Icara%C3%AD." target="_blank" rel="noopener"
+               class="inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-md bg-gold px-6 text-[15px] font-semibold text-night transition hover:bg-gold-soft">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36A9.4 9.4 0 0 1 2.6 12c0-5.2 4.24-9.44 9.46-9.44 2.52 0 4.9.99 6.68 2.77a9.38 9.38 0 0 1 2.76 6.68c0 5.21-4.24 9.45-9.45 9.45m8.04-17.5A11.3 11.3 0 0 0 12.05.67C5.78.67.68 5.77.68 12.04c0 2 .52 3.96 1.52 5.68L.58 23.33l5.74-1.5a11.33 11.33 0 0 0 5.73 1.46c6.27 0 11.37-5.1 11.37-11.37 0-3.04-1.18-5.9-3.33-8.04"/></svg>
+              Agendar atendimento
+            </a>
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.+Sete+de+Setembro,+317,+Icara%C3%AD,+Niter%C3%B3i+-+RJ,+24230-251" target="_blank" rel="noopener"
+               class="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-md border border-silver/25 px-6 text-[15px] font-medium text-ice transition hover:border-gold hover:text-gold">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-8-8 18-2-8Z"/></svg>
+              Como chegar
+            </a>
+          </div>
+        </div>
+
+        <!-- Mapa com loading="lazy": só carrega quando o visitante chega perto, sem pesar o início da página -->
+        <div class="reveal overflow-hidden rounded-xl border border-silver/10 shadow-2xl shadow-black/40">
+          <iframe
+            title="Mapa: MSG Advogados, Av. Sete de Setembro, 317, Icaraí, Niterói"
+            src="https://www.google.com/maps?q=Av.+Sete+de+Setembro,+317,+Icara%C3%AD,+Niter%C3%B3i+-+RJ,+24230-251&amp;output=embed"
+            class="h-[300px] w-full md:h-[420px]" style="border:0; filter: grayscale(.35) contrast(1.05);"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA FINAL ============ -->
+    <section class="hero-bg border-t border-silver/10 py-16 md:py-20">
+      <div class="reveal mx-auto max-w-3xl px-4 text-center sm:px-6">
+        <svg class="mx-auto h-12 w-12" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <path d="M32 3 57 17.5v29L32 61 7 46.5v-29Z" stroke="#C5A059" stroke-width="1.6"/>
+          <path d="M19.5 43V21.5L32 35.5l12.5-14V43" stroke="#CBD5E1" stroke-width="3" stroke-linecap="square"/>
+          <path d="M27 43h10" stroke="#C5A059" stroke-width="1.6"/>
+        </svg>
+        <h2 class="mt-6 font-serif text-[32px] font-semibold leading-tight text-ice md:text-5xl">Converse com a equipe da MSG Advogados</h2>
+        <p class="mx-auto mt-4 max-w-xl text-[15.5px] leading-relaxed text-silver/85">Envie uma mensagem para agendar um atendimento presencial em Icaraí ou uma reunião online.</p>
+        <a href="https://wa.me/5521986230604?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20MSG%20Advogados%20e%20gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener"
+           class="mt-8 inline-flex min-h-[52px] w-full items-center justify-center gap-2.5 rounded-md bg-gold px-7 text-[15px] font-semibold text-night transition hover:bg-gold-soft sm:w-auto">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36A9.4 9.4 0 0 1 2.6 12c0-5.2 4.24-9.44 9.46-9.44 2.52 0 4.9.99 6.68 2.77a9.38 9.38 0 0 1 2.76 6.68c0 5.21-4.24 9.45-9.45 9.45m8.04-17.5A11.3 11.3 0 0 0 12.05.67C5.78.67.68 5.77.68 12.04c0 2 .52 3.96 1.52 5.68L.58 23.33l5.74-1.5a11.33 11.33 0 0 0 5.73 1.46c6.27 0 11.37-5.1 11.37-11.37 0-3.04-1.18-5.9-3.33-8.04"/></svg>
+          Falar pelo WhatsApp
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="border-t border-silver/10 bg-night pb-24 pt-12 text-sm md:pb-12">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="grid gap-8 md:grid-cols-3">
+        <div>
+          <p class="font-serif text-xl font-semibold text-ice">Monteiro, Sampaio &amp; Guimarães Advogados</p>
+          <p class="mt-1 text-[11px] tracking-[0.28em] text-gold">MSG ADVOGADOS</p>
+        </div>
+        <div class="text-silver/80">
+          <p class="font-medium text-ice">Endereço</p>
+          <p class="mt-2 leading-relaxed">Edifício Near Offices<br>Av. Sete de Setembro, 317, Sala 808<br>Icaraí, Niterói - RJ · CEP 24230-251</p>
+        </div>
+        <div class="text-silver/80">
+          <p class="font-medium text-ice">Contato</p>
+          <p class="mt-2">Telefone / WhatsApp:<br><a href="tel:+5521986230604" class="hover:text-gold">(21) 98623-0604</a></p>
+          <p class="mt-2">Atendimento presencial em Icaraí e online em todo o Brasil.</p>
+        </div>
+      </div>
+      <div class="mt-10 border-t border-silver/10 pt-6 text-[12.5px] leading-relaxed text-silver/55">
+        <p>Conteúdo meramente informativo, em conformidade com o Provimento 205/2021 da OAB. Protótipo demonstrativo desenvolvido para apresentação.</p>
+        <p class="mt-2">© <span id="ano">2026</span> Monteiro, Sampaio &amp; Guimarães Advogados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ BOTÃO FLUTUANTE WHATSAPP ============ -->
+  <a href="https://wa.me/5521986230604?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20MSG%20Advogados%20e%20gostaria%20de%20falar%20com%20a%20equipe." target="_blank" rel="noopener"
+     aria-label="Falar com a MSG Advogados pelo WhatsApp"
+     class="fixed bottom-4 right-4 z-50 flex h-14 w-14 items-center justify-center rounded-full border border-gold/50 bg-night text-whats shadow-xl shadow-black/50 transition hover:scale-105 hover:border-gold md:bottom-6 md:right-6">
+    <svg class="h-7 w-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36A9.4 9.4 0 0 1 2.6 12c0-5.2 4.24-9.44 9.46-9.44 2.52 0 4.9.99 6.68 2.77a9.38 9.38 0 0 1 2.76 6.68c0 5.21-4.24 9.45-9.45 9.45m8.04-17.5A11.3 11.3 0 0 0 12.05.67C5.78.67.68 5.77.68 12.04c0 2 .52 3.96 1.52 5.68L.58 23.33l5.74-1.5a11.33 11.33 0 0 0 5.73 1.46c6.27 0 11.37-5.1 11.37-11.37 0-3.04-1.18-5.9-3.33-8.04"/></svg>
+  </a>
+
+  <script>
+    // Ano automático no rodapé
+    document.getElementById('ano').textContent = new Date().getFullYear();
+
+    // Cabeçalho ganha fundo sólido ao rolar (legibilidade sobre o conteúdo)
+    const topo = document.getElementById('topo');
+    const pintarTopo = () => {
+      const rolou = window.scrollY > 12;
+      topo.classList.toggle('bg-night/95', rolou);
+      topo.classList.toggle('backdrop-blur', rolou);
+      topo.classList.toggle('border-b', rolou);
+      topo.classList.toggle('border-silver/10', rolou);
+    };
+    pintarTopo();
+    window.addEventListener('scroll', pintarTopo, { passive: true });
+
+    // Revela elementos ao entrar na tela (IntersectionObserver é nativo e leve)
+    const itens = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const obs = new IntersectionObserver((entradas) => {
+        entradas.forEach((e) => {
+          if (e.isIntersecting) { e.target.classList.add('is-visible'); obs.unobserve(e.target); }
+        });
+      }, { threshold: 0.12 });
+      itens.forEach((el) => obs.observe(el));
+    } else {
+      itens.forEach((el) => el.classList.add('is-visible'));
+    }
+  </script>
+</body>
+</html>
